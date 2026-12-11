@@ -2,6 +2,10 @@
 
 HMA AI-BOT is a capstone prototype for a human-reviewed WhatsApp support workflow. It combines an operator desktop, customer profiles, outreach review, a signed Meta webhook receiver, and a private retrieval-augmented AI service. This source copy uses test fixtures intended to be fictional and generic configuration examples. Customer-related literals identified during the privacy review were replaced with independently invented inputs. It does not include a production knowledge index.
 
+## Project Recognition
+
+Team B received the Best Team Award - Second Place at the FIU Fall 2026 Capstone Showcase on December 4, 2026.
+
 ## Architecture
 
 ```text
@@ -84,7 +88,7 @@ Meta-approved proactive messaging templates and WhatsApp voice calling are not i
 
 The project was developed by two capstone teams:
 
-**Team A ? customer memory and context**
+**Team A - customer memory and context**
 
 - Jose Rodriguez
 - Daniel Losa
@@ -92,9 +96,9 @@ The project was developed by two capstone teams:
 - Andry Valdes
 - Adrian Sintas
 
-**Team B ? Meta WhatsApp integration, messaging, customer profiling, proactive outreach and the Windows operator application**
+**Team B - Meta WhatsApp integration, messaging, customer profiling, proactive outreach and the Windows operator application**
 
-- Ramon Mata ? Team Lead
+- Ramon Mata - Team Lead
 - Zachri Hall
 - Mauro Angelini
 - Camila Perez Triana
@@ -103,10 +107,10 @@ Both teams contributed to integration and testing.
 
 **Project contacts**
 
-- Alejandro Arrieta ? Product Owner and source contributor
-- Sebastian Marroquin ? Technical Mentor
+- Alejandro Arrieta - Product Owner and source contributor
+- Sebastian Marroquin - Technical Mentor
 
-No contributor email addresses or private Git history are included in this copy.
+No contributor email addresses or private Git history are included in this copy. GitHub contributor counts reflect this fresh sanitized repository history; the list above credits the original project contributors.
 
 ## License and publication status
 
