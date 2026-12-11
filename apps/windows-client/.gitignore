@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Electron
+node_modules/
+dist/
+release/
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*credential*
+*secret*
+
+# WhatsApp authentication/session state
+baileys_auth/
+baileys_public/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Runtime data
+data/
+logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.db.bak
+
+# Generated/exported artifacts
+*.zip
+*.exe
+*.asar
+
+# OS/editor
+.DS_Store
+Thumbs.db

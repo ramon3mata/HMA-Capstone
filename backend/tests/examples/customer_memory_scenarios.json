@@ -1,0 +1,59 @@
+[
+  {
+    "scenario_id": "fictional_training",
+    "chat_id": "fictional_customer_001",
+    "language": "en",
+    "title": "Fictional training inquiry",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "message": "I am curious about a leadership training course."
+      },
+      {
+        "speaker": "staff",
+        "message": "A team member can share the schedule."
+      }
+    ],
+    "expected_memory": [
+      "The customer asked about leadership training."
+    ]
+  },
+  {
+    "scenario_id": "fictional_research",
+    "chat_id": "fictional_customer_002",
+    "language": "en",
+    "title": "Fictional research inquiry",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "message": "Could I learn about the survey research workshop?"
+      },
+      {
+        "speaker": "staff",
+        "message": "We can provide workshop details."
+      }
+    ],
+    "expected_memory": [
+      "The customer asked about a research workshop."
+    ]
+  },
+  {
+    "scenario_id": "fictional_access",
+    "chat_id": "fictional_customer_003",
+    "language": "en",
+    "title": "Fictional portal inquiry",
+    "conversation": [
+      {
+        "speaker": "customer",
+        "message": "Where can I find the course portal?"
+      },
+      {
+        "speaker": "staff",
+        "message": "The team can provide access instructions."
+      }
+    ],
+    "expected_memory": [
+      "The customer asked about accessing the course portal."
+    ]
+  }
+]

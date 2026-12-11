@@ -1,0 +1,76 @@
+{
+  "name": "valentina-webapp",
+  "private": true,
+  "version": "1.0.3",
+  "description": "HMA AI-BOT WhatsApp desktop app",
+  "author": "HMA",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "test": "node --test tests/*.test.js tests/*.test.cjs",
+    "test:ui": "playwright test",
+    "test:open-documents": "electron tests/open-default-apps.cjs",
+    "test:package": "electron tests/package-smoke.cjs",
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "electron": "npm run build && electron electron/main.cjs",
+    "dist": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "whatsapp-web.js": "^1.34.7",
+    "baileys": "7.0.0-rc13",
+    "pino": "^9.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@vitejs/plugin-react": "^4.3.2",
+    "concurrently": "^10.0.0",
+    "electron": "^42.3.0",
+    "electron-builder": "^26.8.1",
+    "vite": "^7.3.8",
+    "wait-on": "^9.0.10"
+  },
+  "build": {
+    "appId": "com.hma.aibot",
+    "productName": "HMA AI-BOT",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json",
+      "node_modules/**/*",
+      "!**/{test,tests,__tests__,fixtures,examples,coverage,.github}/**",
+      "!**/*.{test,spec}.{js,cjs,mjs,ts,cts,mts,jsx,tsx}",
+      "!**/*.map",
+      "!**/.env*",
+      "!**/*.{sqlite,sqlite3,db}",
+      "!**/{.security-audit,test-results,playwright-report}/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../dist/hma-backend",
+        "to": "backend"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "artifactName": "HMA-AI-BOT-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "HMA AI-BOT"
+    }
+  }
+}

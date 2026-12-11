@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.pyc
+*.pyo
+
+data/
+docs/
+
+.env
+.env.*
+*.key
+*.pem
+
+docker/model-bridge/

@@ -1,0 +1,10 @@
+{
+  "current": "v1",
+  "available": [
+    "v1"
+  ],
+  "v1": {
+    "released_at": "2026-04-10T00:00:00Z",
+    "description": "Baseline production profile"
+  }
+}

@@ -1,0 +1,3 @@
+-r requirements.txt
+# FastAPI HTTP contract tests; no production dependency changes.
+httpx==0.28.1

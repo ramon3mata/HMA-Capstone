@@ -1,0 +1,46 @@
+{
+  "meta_inbound_text_event": {
+    "object": "whatsapp_business_account",
+    "entry": [
+      {
+        "id": "synthetic-business-account",
+        "changes": [
+          {
+            "field": "messages",
+            "value": {
+              "messaging_product": "whatsapp",
+              "contacts": [
+                {
+                  "profile": {
+                    "name": "Synthetic Customer"
+                  },
+                  "wa_id": "15550100001"
+                }
+              ],
+              "messages": [
+                {
+                  "from": "15550100001",
+                  "id": "wamid.synthetic-001",
+                  "timestamp": "1793133000",
+                  "text": {
+                    "body": "Hola, necesito información sobre capacitación."
+                  },
+                  "type": "text"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "normalized_event": {
+    "chat_id": "15550100001",
+    "customer_id": "15550100001",
+    "message": "Hola, necesito información sobre capacitación.",
+    "timestamp": "2026-10-27T20:30:00Z",
+    "whatsapp_message_id": "wamid.synthetic-001",
+    "direction": "inbound",
+    "sender_name": "Synthetic Customer"
+  }
+}
